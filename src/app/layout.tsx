@@ -13,11 +13,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "GarnLoop, Inc. | Digital Products Company",
+    default: "GarnLoop, Inc. | SaaS and Data Products",
     template: "%s | GarnLoop",
   },
   description:
-    "GarnLoop builds and operates lean internet products across content distribution, wellness, and lifestyle verticals.",
+    "GarnLoop, Inc. builds SaaS and data tools for businesses, led by TrendCite, retail price intelligence for consumer brands.",
   metadataBase: new URL("https://garnloop.com"),
   openGraph: {
     type: "website",

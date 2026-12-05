@@ -5,7 +5,7 @@ import { companies } from "@/data/portfolio";
 
 export const metadata: Metadata = {
   title: "Portfolio",
-  description: "Explore the companies and products in the GarnLoop portfolio.",
+  description: "TrendCite, RssDrop and the other products GarnLoop builds and operates.",
 };
 
 export default function PortfolioPage() {
@@ -28,7 +28,7 @@ export default function PortfolioPage() {
       {/* Portfolio Grid */}
       <section className="pb-20 lg:pb-28">
         <div className="max-w-6xl mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {companies.map((company, i) => (
               <FadeIn key={company.slug} delay={i * 0.1}>
                 <PortfolioCard company={company} />

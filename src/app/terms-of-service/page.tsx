@@ -13,7 +13,7 @@ export default function TermsOfServicePage() {
       <div className="max-w-3xl mx-auto px-6">
         <h1 className="text-3xl font-bold text-text-primary mb-2">Terms of Service</h1>
         <p className="text-sm text-text-muted mb-10">
-          Effective Date: January 1, 2025 &middot; Last Updated: April 2026
+          Effective Date: December 5, 2026 &middot; Last Updated: December 5, 2026
         </p>
 
         <LegalSection title="1. Acceptance of Terms">
@@ -28,7 +28,7 @@ export default function TermsOfServicePage() {
         <LegalSection title="2. Description of Service">
           <p>
             {site.name} is a digital company. This Site is informational in
-            nature and provides information about our company, portfolio, and services. We
+            nature and provides information about our company, portfolio, and products. We
             reserve the right to modify, suspend, or discontinue any aspect of the Site at
             any time.
           </p>

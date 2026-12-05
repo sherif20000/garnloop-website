@@ -5,7 +5,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about GarnLoop's mission, philosophy, and the team behind our portfolio.",
+    "GarnLoop, Inc. builds SaaS and data tools, led by TrendCite. Our story, philosophy and leadership.",
 };
 
 export default function AboutPage() {
@@ -43,10 +43,11 @@ export default function AboutPage() {
                 products that work, generate revenue, and compound over time.
               </p>
               <p>
-                GarnLoop operates a portfolio of independent internet products across
-                content distribution, wellness, and lifestyle verticals. Each product
-                runs with minimal overhead and maximum focus, backed by shared
-                infrastructure and strategic oversight.
+                Our main product is TrendCite, a retail price intelligence platform that
+                helps consumer brands see their shelf prices, offers and stock against
+                rivals across retailers every day. Next to it we run RssDrop, a feed tool
+                for publishers and teams, and a small set of content publications. Every
+                product is built and operated in-house on shared infrastructure.
               </p>
             </div>
           </FadeIn>
@@ -114,26 +115,21 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <FadeIn>
             <h2 className="text-2xl font-bold text-text-primary mb-6">
-              Verticals We Operate In
+              What We Build
             </h2>
             <p className="text-text-secondary mb-10 max-w-xl mx-auto">
-              We focus on three verticals where we see the strongest opportunities for
-              lean, profitable digital products.
+              Two kinds of products, one small team and shared infrastructure.
             </p>
           </FadeIn>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {[
               {
-                title: "Content Distribution",
-                desc: "Tools that help creators and publishers distribute content across channels efficiently.",
+                title: "SaaS and Data Tools",
+                desc: "Software for businesses: TrendCite for retail price intelligence, and RssDrop for turning websites into feeds.",
               },
               {
-                title: "Wellness",
-                desc: "Digital products that support health, self-care, and personal well-being.",
-              },
-              {
-                title: "Lifestyle",
-                desc: "Platforms that enhance everyday life through smart, simple digital experiences.",
+                title: "Content Publications",
+                desc: "Independent review and advice sites, such as SleepyHero and PeakGearGuide, grown through organic search.",
               },
             ].map((item, i) => (
               <FadeIn key={item.title} delay={i * 0.1}>

@@ -132,7 +132,7 @@ export default function Home() {
               Products we&apos;ve built and launched under the GarnLoop umbrella.
             </p>
           </FadeIn>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {companies.map((company, i) => (
               <FadeIn key={company.slug} delay={i * 0.1}>
                 <PortfolioCard company={company} />
@@ -181,7 +181,7 @@ export default function Home() {
             url: "https://garnloop.com",
             email: "Hello@garnloop.com",
             description:
-              "Digital company that builds and operates lean internet products.",
+              "Delaware product company building SaaS and data tools, led by TrendCite, a retail price intelligence platform for consumer brands.",
           }),
         }}
       />

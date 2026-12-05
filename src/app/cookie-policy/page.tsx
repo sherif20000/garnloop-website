@@ -13,7 +13,7 @@ export default function CookiePolicyPage() {
       <div className="max-w-3xl mx-auto px-6">
         <h1 className="text-3xl font-bold text-text-primary mb-2">Cookie Policy</h1>
         <p className="text-sm text-text-muted mb-10">
-          Effective Date: January 1, 2025 &middot; Last Updated: April 2026
+          Effective Date: December 5, 2026 &middot; Last Updated: December 5, 2026
         </p>
 
         <LegalSection title="1. What Are Cookies">
@@ -36,19 +36,18 @@ export default function CookiePolicyPage() {
               and security. The Site cannot function properly without these cookies.
             </li>
             <li>
-              <strong>Analytics Cookies:</strong> If enabled in the future, these cookies
-              help us understand how visitors interact with the Site by collecting and
-              reporting information anonymously. We will update this policy accordingly.
+              <strong>Analytics:</strong> We use Vercel Web Analytics, which measures
+              visits in aggregate without setting cookies. If we ever add analytics
+              cookies, we will update this policy first.
             </li>
           </ul>
         </LegalSection>
 
         <LegalSection title="3. Third-Party Cookies">
           <p>
-            At launch, our Site does not set third-party cookies. Our hosting provider
-            (Vercel) may set essential cookies required for site delivery and performance.
-            If we add analytics or other third-party services in the future, this section
-            will be updated to reflect those changes.
+            Our Site does not set third-party cookies. Our hosting provider (Vercel) may
+            set essential cookies required for site delivery and performance. If we add
+            other third-party services, this section will be updated first.
           </p>
         </LegalSection>
 

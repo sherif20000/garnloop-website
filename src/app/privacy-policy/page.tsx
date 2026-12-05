@@ -13,7 +13,7 @@ export default function PrivacyPolicyPage() {
       <div className="max-w-3xl mx-auto px-6">
         <h1 className="text-3xl font-bold text-text-primary mb-2">Privacy Policy</h1>
         <p className="text-sm text-text-muted mb-10">
-          Effective Date: January 1, 2025 &middot; Last Updated: April 2026
+          Effective Date: December 5, 2026 &middot; Last Updated: December 5, 2026
         </p>
 
         <LegalSection title="1. Introduction">
@@ -91,9 +91,11 @@ export default function PrivacyPolicyPage() {
 
         <LegalSection title="6. Third-Party Services">
           <p>
-            Our Site is hosted on Vercel. We may use analytics services in the future to
-            help us understand Site usage. These third-party services may collect
-            information in accordance with their own privacy policies.
+            Our Site is hosted on Vercel. We use Vercel Web Analytics to understand
+            Site usage in aggregate; it does not use cookies to track you across
+            sites. Our products (such as TrendCite and RssDrop) run on their own
+            websites and have their own privacy policies, which apply when you use
+            them.
           </p>
         </LegalSection>
 
