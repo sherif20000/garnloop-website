@@ -5,8 +5,19 @@ export const site = {
   description:
     "GarnLoop, Inc. is a Delaware product company. We build SaaS and data tools for businesses, led by TrendCite, our retail price intelligence platform for consumer brands, and we run a small set of content products. Every product is built and operated in-house.",
   url: "https://garnloop.com",
-  email: "Hello@garnloop.com",
-  foundingYear: 2025,
+  email: "hello@garnloop.com",
+  phone: "+1 302 599 2288",
+  phoneHref: "tel:+13025992288",
+  address: {
+    label: "Registered office",
+    street: "131 Continental Dr, Suite 305",
+    city: "Newark",
+    region: "DE",
+    postalCode: "19713",
+    country: "USA",
+    countryCode: "US",
+  },
+  foundingYear: 2026,
   incorporationState: "Delaware",
   founder: {
     name: "Sherif Elkady",

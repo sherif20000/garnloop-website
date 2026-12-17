@@ -179,7 +179,16 @@ export default function Home() {
             "@type": "Organization",
             name: "GarnLoop, Inc.",
             url: "https://garnloop.com",
-            email: "Hello@garnloop.com",
+            email: site.email,
+            telephone: site.phone,
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: site.address.street,
+              addressLocality: site.address.city,
+              addressRegion: site.address.region,
+              postalCode: site.address.postalCode,
+              addressCountry: site.address.countryCode,
+            },
             description:
               "Delaware product company building SaaS and data tools, led by TrendCite, a retail price intelligence platform for consumer brands.",
           }),

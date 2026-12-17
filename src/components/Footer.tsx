@@ -55,9 +55,19 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-10 pt-6 border-t border-dark-700/50 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-text-muted">
-            &copy; {new Date().getFullYear()} {site.name} All rights reserved.
-          </p>
+          <div className="text-xs text-text-muted text-center sm:text-left space-y-1">
+            <p>
+              &copy; {new Date().getFullYear()} {site.name} All rights reserved.
+            </p>
+            <p>
+              {site.address.label}: {site.address.street}, {site.address.city},{" "}
+              {site.address.region} {site.address.postalCode}, {site.address.country}
+              {" · "}
+              <a href={site.phoneHref} className="hover:text-accent-400 transition-colors">
+                {site.phone}
+              </a>
+            </p>
+          </div>
           <div className="flex items-center gap-4">
             <a
               href={`mailto:${site.email}`}

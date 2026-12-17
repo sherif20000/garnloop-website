@@ -35,8 +35,15 @@ export default function ContactPage() {
               {site.email}
             </a>
             <div className="mt-8 pt-6 border-t border-dark-700">
-              <p className="text-sm text-text-muted">
-                {site.name} &mdash; United States
+              <p className="text-sm text-text-secondary font-medium">{site.name}</p>
+              <p className="mt-1 text-sm text-text-muted">
+                {site.address.label}: {site.address.street}, {site.address.city},{" "}
+                {site.address.region} {site.address.postalCode}, {site.address.country}
+              </p>
+              <p className="mt-1 text-sm text-text-muted">
+                <a href={site.phoneHref} className="hover:text-accent-400 transition-colors">
+                  {site.phone}
+                </a>
               </p>
             </div>
           </div>
